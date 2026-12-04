@@ -13,7 +13,7 @@ Gem::Specification.new do |s|
   s.license     = "MIT"
   s.metadata["rubygems_mfa_required"] = "true"
 
-  s.required_ruby_version = ">= 3.1"
+  s.required_ruby_version = ">= 3.3"
 
   s.files         = Dir["{lib}/**/*"]
   s.require_paths = ["lib"]
